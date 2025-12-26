@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Selection Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Course Selection & Scheduling System</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Select Semester</h2>
+            <select id="semester" onchange="loadCourses()">
+                <option value="default" selected disabled>Select your semester</option>
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">Semester 3</option>
+                <option value="4">Semester 4</option>
+            </select>
+        </div>
+
+        <div class="card">
+            <h2>Available Courses</h2>
+            <div id="courseList" class="list-box">Select semester to view courses.</div>
+        </div>
+
+        <div class="card">
+            <h2>Your Selected Courses</h2>
+            <div id="selectedCourses" class="list-box empty">No courses selected.</div>
+        </div>
+
+        <button class="submit-btn" onclick="submitCourses()">Submit Selection</button>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
